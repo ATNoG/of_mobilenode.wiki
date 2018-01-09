@@ -5,7 +5,7 @@
 
 ## Tutorials
 * [Setting up the MN](tutorial#setting-up-the-mn)
-* [Setting up the Router and APs](tutorial#setting-up-the-router,-Access-points-and-listener)
+* [Setting up the Router and APs](tutorial#setting-up-the-router,-access-points-and-listener)
 * [Setting up the Controller](tutorial#setting-up-the-controller)
 
 ## Demos
