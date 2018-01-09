@@ -5,6 +5,7 @@
 
 ## Tutorials
 * [Setting up the MN](#)
+* [Setting up the Router and APs](#)
 * [Setting up the Controller](#)
 
 ## Demos
