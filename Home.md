@@ -10,6 +10,6 @@ OFMN does not modify the source code of such OpenFlow agents. Instead, OFMN expl
 
 This project was develop by
 
-[Flávio Meneses](https://atnog.av.it.pt/members/flaviomeneses), [Carlos Guimarães](https://atnog.av.it.pt/members/cguimaraes), [Daniel Corujo](https://atnog.av.it.pt/members/dcorujo), [Rui L. Aguiar](https://atnog.av.it.pt/members/rlaa)
+[Flávio Meneses](https://atnog.av.it.pt/members/flaviomeneses), [Carlos Guimarães](https://atnog.av.it.pt/members/cguimaraes), [Daniel Corujo](https://atnog.av.it.pt/members/dcorujo), [Rui L. Aguiar](https://atnog.av.it.pt/members/ruilaa)
 
 and it is maintained by ATNoG.
