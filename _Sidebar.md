@@ -14,4 +14,4 @@
 * [Demo#3](#)
 
 ## Support
-* [Contact](overview#authors)
+* [Contact](home#authors)
