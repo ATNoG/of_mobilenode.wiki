@@ -4,7 +4,7 @@
 * [Required software](#)
 
 ## Tutorials
-* [Setting up the MN](#setting-up-the-MN)
+* [Setting up the MN][[tutorial|#setting-up-the-MN]]
 * [Setting up the Router and APs](#)
 * [Setting up the Controller](#)
 
