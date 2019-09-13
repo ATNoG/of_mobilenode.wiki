@@ -6,10 +6,12 @@ OpenFlow within the Mobile Node (OFMN) is an open-source project that implements
 
 OFMN does not modify the source code of such OpenFlow agents. Instead, OFMN exploits specific configurations of the OvS and POX, in order to enable the OpenFlow control path to be extended all the way to mobile user (i.e., MN).
 
-# Authors
+# Project Members
 
-This project was develop by
+- [Flavio Meneses](https://www.it.pt/Members/Index/18857) (Developer)
+- [Daniel Corujo](https://www.it.pt/Members/Index/1953) (Project Manager)
+- [Rui Aguair](https://www.it.pt/Members/Index/357) (Team Leader)
 
-[Flávio Meneses](https://atnog.av.it.pt/members/flaviomeneses), [Carlos Guimarães](https://atnog.av.it.pt/members/cguimaraes), [Daniel Corujo](https://atnog.av.it.pt/members/dcorujo), [Rui L. Aguiar](https://atnog.av.it.pt/members/ruilaa)
+**_Contributors_**
 
-and it is maintained by ATNoG.
+- Carlos Guimaraes
